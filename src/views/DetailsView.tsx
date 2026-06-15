@@ -366,12 +366,12 @@ export function DetailsView({
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[11px] text-on-surface-variant font-semibold uppercase tracking-wider block">Registrant Full Name</label>
-                    <input type="text" required placeholder="Eleanor Vance" value={reserveName} onChange={(e) => setReserveName(e.target.value)} className="w-full bg-transparent border-b border-surface-highest pb-2 pt-1 text-xs outline-none focus:border-black" />
+                    <input type="text" required placeholder="Shajid Shahriar" value={reserveName} onChange={(e) => setReserveName(e.target.value)} className="w-full bg-transparent border-b border-surface-highest pb-2 pt-1 text-xs outline-none focus:border-black" />
                   </div>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="space-y-1.5">
                       <label className="text-[11px] text-on-surface-variant font-semibold uppercase tracking-wider block">Email Address</label>
-                      <input type="email" required placeholder="vance@corporate.com" value={reserveEmail} onChange={(e) => setReserveEmail(e.target.value)} className="w-full bg-transparent border-b border-surface-highest pb-2 pt-1 text-xs outline-none focus:border-black" />
+                      <input type="email" required placeholder="shajid.shahriar@example.com" value={reserveEmail} onChange={(e) => setReserveEmail(e.target.value)} className="w-full bg-transparent border-b border-surface-highest pb-2 pt-1 text-xs outline-none focus:border-black" />
                     </div>
                     <div className="space-y-1.5">
                       <label className="text-[11px] text-on-surface-variant font-semibold uppercase tracking-wider block">Phone Connection</label>

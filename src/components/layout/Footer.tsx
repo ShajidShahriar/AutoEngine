@@ -155,7 +155,7 @@ export function Footer() {
                 <input
                   type="email"
                   required
-                  placeholder="name@domain.com"
+                  placeholder="shajid.shahriar@example.com"
                   value={emailValue}
                   onChange={(e) => setEmailValue(e.target.value)}
                   className="bg-transparent text-white px-2 py-2 text-xs flex-1 focus:outline-none placeholder-zinc-500"

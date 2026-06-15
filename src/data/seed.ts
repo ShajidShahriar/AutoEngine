@@ -391,11 +391,11 @@ export const CATEGORIES_DATA: Category[] = [
 
 export const TEAM_MEMBERS: TeamMember[] = [
   {
-    name: "Eleanor Vance",
+    name: "Shajid Shahriar",
     role: "Chief Executive Officer",
     imageUrl:
       "https://lh3.googleusercontent.com/aida-public/AB6AXuC-lKICjaxcme7z27LJRYhcd_U8zcJSR0VzWEj1s6BUUGSv855XR5netLJXfX2NqFzkBztfOR8g1xljx-GrpRqAu0NcTr_f-ZuxQNl1D0_hBsHq5pPfInKaJ_htxx51kEKzJW1lIJor-RWEeFTGmabOSa06YT4s9SxP8LF_soUUep9_u1OlQbz7NPDBaHEHejvBUZvfKAKx6ztWUDQ3wbv3ZIBgI4YetFElfS4nQArrFKwRUiudp7sVkgxVR3alJTrFA6bXljT6zpI5",
-    alt: "Eleanor Vance portrait headshot",
+    alt: "Shajid Shahriar portrait headshot",
   },
   {
     name: "Marcus Reed",

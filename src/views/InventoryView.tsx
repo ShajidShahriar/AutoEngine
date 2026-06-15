@@ -9,7 +9,7 @@ import { useAppContext } from "@/components/providers/AppProvider";
 import type { Vehicle } from "@/types/vehicle.types";
 
 export function InventoryView() {
-  const { savedVehicles, setSavedVehicles } = useAppContext();
+  const { savedVehicles, toggleSave } = useAppContext();
   const savedIds = savedVehicles.map((v) => v.id);
 
   const [vehicles, setVehicles] = useState<Vehicle[]>([]);
@@ -41,11 +41,7 @@ export function InventoryView() {
   }, []);
 
   const onToggleSave = (car: Vehicle) => {
-    if (savedIds.includes(car.id)) {
-      setSavedVehicles(savedVehicles.filter((v) => v.id !== car.id));
-    } else {
-      setSavedVehicles([...savedVehicles, car]);
-    }
+    toggleSave(car);
   };
 
   // Pagination logic
